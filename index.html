@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar md:navbar-expand bg-1 bg-white ">
+        <div class="container ">
+            <a class="navbar-brand">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-2   ">
+                            <i class=" fs-lg rounded-circle p-5 bg-orange  fa-solid fa-utensils"></i>
+
+
+                        </div>
+                        <div class="col-10 ps-8 pt-2">
+                            <h2 class="fg-black fs-xl fw-bolder">What's For Dinner</h2>
+                            <p class="fs-sm fw-light fg-black">Your daily meal inspiration</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                </div>
+                <div class="drawer-body mb-2 md:mb-0  d-flex flex-wrap  ">
+                    <ul class="nav navbar-nav  me-0  d-flex flex-wrap justify-content-end ">
+                        <li class="nav-item ">
+                            <a class="nav-link active" aria-current="page" href="#"><i
+                                    class="fs-lg fg-i fa-solid fa-bookmark"></i></a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link" href="#"><i class="fs-lg fg-i fa-solid fa-clock-rotate-left"></i></a>
+                        </li>
+
+                        <li class="nav-item ">
+                            <a class="nav-link " aria-disabled="true"><i class="fs-lg fg-i fa-solid fa-gear"></i></a>
+                        </li>
+
+
+
+                        <img class="w-5  rounded-circle" src="ig/imgi_1_avatar-4.jpg" alt="">
+
+                    </ul>
+
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+
+
+    <section >
+        <div class="container z w-75 mb-10 bg-white mt-12 rounded-8">
+            <div class="row">
+
+                <div id="food" class="col-12 md:col-5 px-0 position-relative">
+                    <img id="food-img" class="w-100 x  " src="ig/imgi_2_photo-1546069901-eacef0df6022.jpg" alt="">
+                    <span id="food-sp1" class="position-absolute sp  p-3 pe-4 ps-4  fg-black bg-white rounded-9"><i
+                            class="pe-1 me-1 fa-solid fg-warning fa-star"></i>4.7
+                        <span id="food-sp2" class="ps-2 fs-sm fw-lighter">(389 reviews)</span></span>
+
+
+                    <div class="container img position-absolute w-75 ">
+                        <div class="row bg-white rounded-8 ps-5 pb-7 pt-7 fg-black">
+                            <div class="col-4">
+                                <div class="text-center">
+                                    <i class="fs-xl fa-solid fa-clock"></i>
+                                    <p id="food-p1" class="m-0 fg-secondary">Prep Time</p>
+                                    <span id="food-sp3">15 min</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="text-center">
+                                    <i class="fs-xl fa-solid fa-fire-burner"></i>
+                                    <p id="food-p2" class="m-0 fg-secondary">Cook Time</p>
+                                    <span id="food-sp4">25 min</span>
+                                </div>
+                            </div>
+
+                            <div class="col-4">
+                                <div class="text-center">
+                                    <i class="fs-xl fa-solid fa-users"></i>
+                                    <p id="food-p3" class="m-0 fg-secondary">Servings</p>
+                                    <span id="food-sp5">4 people</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 md:col-7 pt-8 ps-6 ">
+                    <div class="inner ps-4" id="foods">
+                        <div  class="header">
+                            <div class="pb-6">
+                                <span id="food-sp6" class="fs-sm me-5 p-1 ps-3 pe-3 rounded-7 bg-sp1 fg-black">Intermediate</span>
+                                <span id="food-sp7" class="fs-sm me-5 p-1 ps-3 pe-3 rounded-7 bg-sp2 fg-black">Asian</span>
+                            </div>
+                            <div class="d-flex flex-wrap justify-content-between pb-5">
+                                <div>
+                                    <h2 id="food-h1" class="fg-black fw-bold">Teriyaki Chicken Bowl</h2>
+                                    <p id="food-p4" class="fg-black fw-light ps-5">Sweet and savory chicken over rice with vegetables
+                                    </p>
+                                </div>
+                                <div>
+                                    <i class="fs-lg bg-i p-4 me-2 fa-solid fa-bookmark fg-i2"></i>
+                                    <i class="fs-lg bg-i p-4 ms-1 fa-solid fa-share-nodes fg-i2"></i>
+
+                                </div>
+                            </div>
+
+
+
+
+                        </div>
+
+                        <nav>
+                            <div class="nav nav-tabs " id="nav-tab2" role="tablist">
+                                <button class="nav-link active mx-5" id="nav-Ingredients-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-Ingredients2" type="button" role="tab"
+                                    aria-controls="nav-Ingredients2" aria-selected="true">Ingredients</button>
+                                <button class="nav-link mx-5" id="nav-Instructions-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-Instructions2" type="button" role="tab"
+                                    aria-controls="nav-Instructions2" aria-selected="false">Instructions</button>
+                                <button class="nav-link  mx-5" id="nav-Nutrition-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-Nutrition2" type="button" role="tab"
+                                    aria-controls="nav-Nutrition2" aria-selected="false">Nutrition</button>
+                                <button class="nav-link  mx-5" id="nav-Chef's Tips-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-chef" type="button" role="tab" aria-controls="nav-chef"
+                                    aria-selected="false">Chef's Tips</button>
+                            </div>
+                        </nav>
+                        <div class="tab-content" id="nav-tabContent">
+                            <div class="tab-pane show active" id="nav-Ingredients2" role="tabpanel"
+                                aria-labelledby="nav-Ingredients-tab2" tabindex="0">
+
+                                <div id="ingred" class="bg-d mt-5 ppt-5 pb-5 mb-5">
+
+                                    <ul class="fg-secondary fs-lg   p-8">
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">1</div>
+                                            <span class="ps-5">
+                                                2 potatoes, cubed</span>
+                                        </li>
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">2</div>
+                                            <span class="ps-5">
+                                                1 cauliflower, florets</span>
+                                        </li>
+
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">3</div>
+                                            <span class="ps-5">
+                                                2 carrots, sliced</span>
+                                        </li>
+
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">4</div>
+                                            <span class="ps-5">
+                                                1 can chickpeas</span>
+                                        </li>
+
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">5</div>
+                                            <span class="ps-5">
+                                                400ml coconut milk</span>
+                                        </li>
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">6</div>
+                                            <span class="ps-5">
+                                                3 tablespoons curry powder</span>
+                                        </li>
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">7</div>
+                                            <span class="ps-5">
+                                                1 onion, diced</span>
+                                        </li>
+
+
+
+
+                                        <li class="d-flex pb-3 pt-3 flex-wrap">
+                                            <div class="u p-2 pe-4 ps-4 fs-md rounded-circle  fg-white">8</div>
+                                            <span class="ps-5">
+                                                3 cloves garlic, minced
+                                            </span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="nav-Instructions2" role="tabpanel"
+                                aria-labelledby="nav-Instructions-tab2" tabindex="0">
+                                <div>
+
+                                    <div class="instruction pt-6 pb-6">
+                                        <div class="d-flex flex-wrap pt-5 pb-3">
+                                            <div class="p-6 ps-7 pe-7 u rounded-7 col-1 ">1</div>
+                                            <div class="col-11">
+                                                <p class="fg-black ps-4">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry
+                                                    powder, cook for 1 minute.</p>
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="d-flex flex-wrap pt-5 pb-3">
+                                            <div class="p-6 ps-7 pe-7 u rounded-7 col-1 ">2</div>
+                                            <div class="col-11">
+                                                <p class="fg-black ps-4">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry
+                                                    powder, cook for 1 minute.</p>
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="d-flex flex-wrap pt-5 pb-3">
+                                            <div class="p-6 ps-7 pe-7 u rounded-7 col-1 ">3</div>
+                                            <div class="col-11">
+                                                <p class="fg-black ps-4">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry
+                                                    powder, cook for 1 minute.</p>
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="d-flex flex-wrap pt-5 pb-3">
+                                            <div class="p-6 ps-7 pe-7 u rounded-7 col-1 ">4</div>
+                                            <div class="col-11">
+                                                <p class="fg-black ps-4">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry
+                                                    powder, cook for 1 minute.</p>
+                                            </div>
+
+                                        </div>
+
+
+
+                                        <div class="d-flex flex-wrap pt-5 pb-3">
+                                            <div class="p-6 ps-7 pe-7 u rounded-7 col-1 ">5</div>
+                                            <div class="col-11">
+                                                <p class="fg-black ps-4">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry
+                                                    powder, cook for 1 minute.</p>
+                                            </div>
+
+                                        </div>
+
+
+
+                                        <div class="d-flex flex-wrap pt-5 pb-3">
+                                            <div class="p-6 ps-7 pe-7 u rounded-7 col-1 ">6</div>
+                                            <div class="col-11">
+                                                <p class="fg-black ps-4">Heat oil in a large pot. Sauté onion until
+                                                    soft, add garlic and curry
+                                                    powder, cook for 1 minute.</p>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="nav-Nutrition2" role="tabpanel"
+                                aria-labelledby="nav-Nutrition-tab2" tabindex="0">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="inner pb-5 pt-5 ">
+                                                <div class="d-flex flex-wrap justify-content-between fg-black pt-4">
+                                                    <div
+                                                        class="d-flex flex-wrap align-content-center align-items-center">
+                                                        <i class="fa-solid fa-fire p-3 pt-4 pb-4 rounded-4  u "></i>
+                                                        <h2 class="ps-4 pt-1 fs-md fw-bold">Calories</h2>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <span class="fw-bold fs-md">620 kcal</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-6">
+                                            <div class="inner pb-5 pt-5">
+                                                <div class="d-flex flex-wrap justify-content-between fg-black pt-4">
+                                                    <div
+                                                        class="d-flex flex-wrap align-content-center align-items-center">
+                                                        <i
+                                                            class="fa-solid fa-dumbbell p-3 pt-4 pb-4 rounded-4  bg-primary fg-primary "></i>
+                                                        <h2 class="ps-4 pt-1 fs-md fw-bold">Protein</h2>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <span class="fw-bold fs-md">14g</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col-6">
+                                            <div class="inner pb-5 pt-5">
+                                                <div class="d-flex flex-wrap justify-content-between fg-black pt-4">
+                                                    <div
+                                                        class="d-flex flex-wrap align-content-center align-items-center">
+                                                        <i
+                                                            class="fa-solid fa-wheat-awn p-3 pt-4 pb-4 rounded-4  bg-warning fg-warning "></i>
+                                                        <h2 class="ps-4 pt-1 fs-md fw-bold">Carbohydrates</h2>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <span class="fw-bold fs-md">48g
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-6">
+                                            <div class="inner pb-5 pt-5">
+                                                <div class="d-flex flex-wrap justify-content-between fg-black pt-4">
+                                                    <div
+                                                        class="d-flex flex-wrap align-content-center align-items-center">
+                                                        <i class="fa-solid fa-droplet p-3 pt-4 pb-4 rounded-4  u "></i>
+                                                        <h2 class="ps-4 pt-1 fs-md fw-bold">Fat</h2>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <span class="fw-bold fs-md">16g</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col-6">
+                                            <div class="inner pb-5 pt-5">
+                                                <div class="d-flex flex-wrap justify-content-between fg-black pt-4">
+                                                    <div
+                                                        class="d-flex flex-wrap align-content-center align-items-center">
+                                                        <i
+                                                            class="fa-solid fa-seedling p-3 pt-4 pb-4 rounded-4  bg-success fg-success "></i>
+                                                        <h2 class="ps-4 pt-1 fs-md fw-bold">Fiber</h2>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <span class="fw-bold fs-md">12g
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col-6">
+                                            <div class="inner pb-5 pt-5">
+                                                <div class="d-flex flex-wrap justify-content-between fg-black pt-4">
+                                                    <div
+                                                        class="d-flex flex-wrap align-content-center align-items-center">
+                                                        <i class="fa-solid fa-cube p-3 pt-4 pb-4 rounded-4  u "></i>
+                                                        <h2 class="ps-4 pt-1 fs-md fw-bold">Sodium</h2>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <span class="fw-bold fs-md">480mg</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="nav-chef" role="tabpanel" aria-labelledby="nav-Chef's Tips-tab2"
+                                tabindex="0">
+
+
+                                <div class="d-flex flex-wrap mt-3 p-5 dd  rounded-start-9">
+                                    <div class="pe-5" >
+                                        <i class="fa-solid fs-xs fa-check fg-white p-3 u2 rounded-circle"></i>
+                                    </div>
+                                    <div>
+                                        <p class="fg-black">Add vegetables in order of cooking time needed</p>
+                                    </div>
+                                </div>
+
+
+
+                                 <div class="d-flex flex-wrap mt-3 p-5 dd  rounded-start-9">
+                                    <div class="pe-5" >
+                                        <i class="fa-solid fs-xs fa-check fg-white p-3 u2 rounded-circle"></i>
+                                    </div>
+                                    <div>
+                                        <p class="fg-black">Add vegetables in order of cooking time needed</p>
+                                    </div>
+                                </div>
+
+
+
+                                 <div class="d-flex flex-wrap mt-3 p-5 dd  rounded-start-9">
+                                    <div class="pe-5" >
+                                        <i class="fa-solid fs-xs fa-check fg-white p-3 u2 rounded-circle"></i>
+                                    </div>
+                                    <div>
+                                        <p class="fg-black">Add vegetables in order of cooking time needed</p>
+                                    </div>
+                                </div>
+
+
+
+
+                                 <div class="d-flex flex-wrap mt-3 p-5 dd mb-3  rounded-start-9">
+                                    <div class="pe-5" >
+                                        <i class="fa-solid fs-xs fa-check fg-white p-3 u2 rounded-circle"></i>
+                                    </div>
+                                    <div>
+                                        <p class="fg-black">Add vegetables in order of cooking time needed</p>
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+                        </div>
+
+                        
+                    </div>
+
+                    <div class="pb-9">
+                            <button id="btn" class="ps-12 pe-12 py-5 rounded-9 ">Try Another Recipe</button>
+                        </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
